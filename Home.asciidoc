@@ -16,13 +16,11 @@ CONTRIBUTING :
 •	Maps
 •	Feedback
 •	Towns
-
-o	Daerah Bandung Raya
-
-	Kategori
+     Daerah Bandung Raya
+       Kategori
 •	Tempat Umum
-o	Gambar 
-o	Judul 
+            Gambar 
+            Judul 
 					( after click )
 						- gambar 
 						- informasi singkat
