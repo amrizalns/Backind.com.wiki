@@ -20,8 +20,8 @@ CONTRIBUTING :
  -   Daerah Bandung Raya
     -   Kategori
 •	Tempat Umum
-            Gambar 
-            Judul 
+ -   Gambar 
+    -   Judul 
 					( after click )
 						- gambar 
 						- informasi singkat
