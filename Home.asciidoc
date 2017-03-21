@@ -10,8 +10,8 @@ CONTRIBUTING :
 2.	Register
 •	Email 
 •	Password
-•	Sign up w/ google
-•	Sign up w/ facebook
+•	Sign up with Google (API Google)
+•	Sign up with Facebook (API Facebook)
 
 3.	Main Interface
 •	Maps
