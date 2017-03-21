@@ -22,12 +22,11 @@ CONTRIBUTING :
 •	Tempat Umum
  -   Gambar 
     -   Judul 
-					( after click )
-						- gambar 
-						- informasi singkat
-						- location (open by google maps)
-						- review
-						    - rating 
+       -  ------(onClick)-------
+		- gambar 
+		- informasi singkat
+	        - location (open by google maps)
+		- review (rating)
 •	Kuliner (deskripsi sama dengan tempat umum)
 •	Tempat Wisata (deskripsi sama dengan tempat umum)
 •	Penginapan (deskripsi sama dengan tempat umum)
