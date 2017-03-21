@@ -1,5 +1,7 @@
 PROJECT NAME : Backind.com
+
 DESCRIPTION : Backind.com adalah sebuah aplikasi berbasis android untuk membantu backpaker dalam memanage semua kebutuhan perjalanan dan tempat tinggal (homestay).
+
 CONTRIBUTING :
 ⁃ Splash Screen
     - Login 
