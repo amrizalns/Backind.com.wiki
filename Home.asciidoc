@@ -25,11 +25,9 @@ CONTRIBUTING :
 					( after click )
 						- gambar 
 						- informasi singkat
-						- location
-							- gps 
+						- location (open by google maps)
 						- review
-							- rating 
-							- comment ( feedback )
+						    - rating 
 				- Kuliner
 					- sama spt Tempat Umum
 				- Tempat Wisata
