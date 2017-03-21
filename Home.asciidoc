@@ -3,6 +3,7 @@ DESCRIPTION : Backind.com adalah sebuah aplikasi berbasis android untuk membantu
 
 
 CONTRIBUTING :
+
 1.	Splash Screen
 
 2.	Register
@@ -15,7 +16,9 @@ CONTRIBUTING :
 •	Maps
 •	Feedback
 •	Towns
+
 o	Daerah Bandung Raya
+
 	Kategori
 •	Tempat Umum
 o	Gambar 
@@ -26,9 +29,9 @@ o	Judul
 						- location (open by google maps)
 						- review
 						    - rating 
-				- Kuliner (deskripsi sama dengan tempat umum)
-				- Tempat Wisata (deskripsi sama dengan tempat umum)
-				- Penginapan (deskripsi sama dengan tempat umum)
+•	Kuliner (deskripsi sama dengan tempat umum)
+•	Tempat Wisata (deskripsi sama dengan tempat umum)
+•	Penginapan (deskripsi sama dengan tempat umum)
 	
 
 	
