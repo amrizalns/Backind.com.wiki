@@ -1,5 +1,7 @@
 PROJECT NAME : Backind.com
 DESCRIPTION : Backind.com adalah sebuah aplikasi berbasis android untuk membantu backpaker dalam memanage semua  keperluan saat berada di Kota bandung dengan menginfokan tempat umum, kuliner, tempat wisata, dan penginapan dilengkapi dengan penjelasan dan lokasinya.
+
+
 CONTRIBUTING :
 1.	Splash Screen
 
@@ -24,12 +26,9 @@ o	Judul
 						- location (open by google maps)
 						- review
 						    - rating 
-				- Kuliner
-					- sama spt Tempat Umum
-				- Tempat Wisata
-					- sama spt Tempat Umum
-				- Penginapan
-					- sama spt Tempat Umum
+				- Kuliner (deskripsi sama dengan tempat umum)
+				- Tempat Wisata (deskripsi sama dengan tempat umum)
+				- Penginapan (deskripsi sama dengan tempat umum)
 	
 
 	
