@@ -16,8 +16,8 @@ CONTRIBUTING :
 •	Maps
 •	Feedback
 •	Towns
- •    Daerah Bandung Raya
-    •   Kategori
+ -   Daerah Bandung Raya
+    -   Kategori
 •	Tempat Umum
             Gambar 
             Judul 
